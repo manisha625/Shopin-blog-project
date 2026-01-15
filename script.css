@@ -1,0 +1,103 @@
+.pink-navbar {
+  background-color: #cc6285;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.collection-page {
+   min-height: 100vh;   
+  background-image: url("img3.jpg"); /* your image */
+  background-size: cover;          /* fills the screen */
+  background-position: center;     /* centers image */
+  background-repeat: no-repeat; 
+background-attachment: fixed;   /* no tiling */
+}
+
+.feature-section {
+  background: #f196b9;
+  padding: 16px;
+  border-radius: 8px;
+}
+.feature-img {
+  width: 80%;
+  height: 450px;        /* adjust as you like */
+  object-fit: cover;   /* keeps image proportional */
+  border-radius: 12px;
+}
+.img-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.img-hover {
+  position: relative;
+}
+
+.img-hover:hover::after {
+  opacity: 1;
+}
+/* Page background */
+.contact-page {
+  background-color: #111;
+  margin: 0;
+}
+
+/* Contact section */
+.contact-section {
+  min-height: 100vh;
+  padding: 80px 0;
+  background: linear-gradient(
+      rgba(0,0,0,0.7),
+      rgba(0,0,0,0.7)
+    ),
+    url("contact-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Contact info box */
+.contact-info {
+  padding: 40px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 16px;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+}
+
+/* Button hover */
+.btn-dark:hover {
+  background-color: #333;
+}
+
+
+.carousel-img {
+  height: 500px;  
+  object-fit: cover;  
+}
+.blog-thumb {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+}
+.home-img{
+    height: 500px;  
+  object-fit: cover; 
+}
+.index-class{
+  background-color: rgb(236, 144, 160); /* your image */
+}
